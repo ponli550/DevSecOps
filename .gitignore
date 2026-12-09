@@ -1,0 +1,13 @@
+# Lab evidence: unblurred screenshots and the report can hold PII and the account ID
+evidence/raw/
+evidence/*.png
+evidence/*.pdf
+evidence/*.docx
+
+# Never commit private keys
+*.pem
+*.key
+
+# Secrets and OS noise
+.env
+.DS_Store
